@@ -1,0 +1,97 @@
+panel,item,method,value_or_mean,ci95_low,ci95_high,notes
+Fig4a_chr20_Ne,AFR_14-42 kya,AuxARG (sub800),14522.0,12615.0,17086.0,
+Fig4a_chr20_Ne,AFR_42-84 kya (OOA),AuxARG (sub800),15258.0,13175.0,17408.0,
+Fig4a_chr20_Ne,AFR_84-168 kya,AuxARG (sub800),15853.0,12834.0,19466.0,
+Fig4a_chr20_Ne,AFR_168-336 kya,AuxARG (sub800),31027.0,24907.0,38227.0,
+Fig4a_chr20_Ne,AFR_336-700 kya,AuxARG (sub800),27828.0,20625.0,34884.0,
+Fig4a_chr20_Ne,AFR_0.7-1.4 Mya,AuxARG (sub800),19354.0,13531.0,28784.0,
+Fig4a_chr20_Ne,EUR_14-42 kya,AuxARG (sub800),4244.0,3633.0,4765.0,
+Fig4a_chr20_Ne,EUR_42-84 kya (OOA),AuxARG (sub800),5112.0,4443.0,6157.0,
+Fig4a_chr20_Ne,EUR_84-168 kya,AuxARG (sub800),5932.0,4522.0,6956.0,
+Fig4a_chr20_Ne,EUR_168-336 kya,AuxARG (sub800),14060.0,10407.0,21993.0,
+Fig4a_chr20_Ne,EUR_336-700 kya,AuxARG (sub800),24425.0,18771.0,32322.0,
+Fig4a_chr20_Ne,EUR_0.7-1.4 Mya,AuxARG (sub800),20109.0,13719.0,27743.0,
+Fig4a_chr20_Ne,EAS_14-42 kya,AuxARG (sub800),4068.0,3467.0,5035.0,
+Fig4a_chr20_Ne,EAS_42-84 kya (OOA),AuxARG (sub800),5601.0,4537.0,6344.0,
+Fig4a_chr20_Ne,EAS_84-168 kya,AuxARG (sub800),5991.0,4967.0,7226.0,
+Fig4a_chr20_Ne,EAS_168-336 kya,AuxARG (sub800),14379.0,11439.0,21972.0,
+Fig4a_chr20_Ne,EAS_336-700 kya,AuxARG (sub800),20159.0,14171.0,26649.0,
+Fig4a_chr20_Ne,EAS_0.7-1.4 Mya,AuxARG (sub800),17577.0,10591.0,25381.0,
+Fig4a_HLA_Ne,EUR_14-42 kya,AuxARG (sub800),10433.0,8871.0,11881.0,
+Fig4a_HLA_Ne,EUR_42-84 kya (OOA),AuxARG (sub800),17493.0,9783.0,29096.0,
+Fig4a_HLA_Ne,EUR_84-168 kya,AuxARG (sub800),18810.0,11918.0,28864.0,
+Fig4a_HLA_Ne,EUR_168-336 kya,AuxARG (sub800),21259.0,15902.0,31410.0,
+Fig4a_HLA_Ne,EUR_336-700 kya,AuxARG (sub800),36898.0,26462.0,61939.0,
+Fig4a_HLA_Ne,EUR_0.7-1.4 Mya,AuxARG (sub800),31315.0,21046.0,53960.0,
+Fig4b_1000g_tmrca,LCT_EUR_derived,AuxARG (sub800),619.1,544.2,676.8,27.25x collapse
+Fig4b_1000g_tmrca,LCT_EUR_ancestral,AuxARG (sub800),16871.6,14141.5,20889.2,
+Fig4b_1000g_tmrca,SLC24A5_EUR_center,AuxARG (sub800),1211.6,1104.5,1319.6,8.83x collapse
+Fig4b_1000g_tmrca,SLC24A5_EUR_flank,AuxARG (sub800),10695.9,,,
+Fig4b_1000g_tmrca,chr20_neutral_ALL,AuxARG (sub800),32715.7,,,
+Fig4b_1000g_tmrca,HLA_MHC_mean_ALL,AuxARG (sub800),82661.5,,,2.53x elevation
+Fig4b_1000g_tmrca,HLA_MHC_q90_ALL,AuxARG (sub800),203869.8,,,5.71 Mya
+Fig4c_clues2_sim,s_true=0.0,Oracle_true_tree,-0.00140,-0.00419,0.00138,logLR=0.49
+Fig4c_clues2_sim,s_true=0.0,AuxARG,-0.00299,-0.00591,-0.00007,logLR=1.84
+Fig4c_clues2_sim,s_true=0.0,SINGER_clean,-0.00223,-0.00537,0.00091,logLR=0.97
+Fig4c_clues2_sim,s_true=0.0,Threads_POLEGON,-0.00301,-0.00645,0.00044,logLR=1.42
+Fig4c_clues2_sim,s_true=0.01,Oracle_true_tree,0.01196,0.00877,0.01514,logLR=33.95
+Fig4c_clues2_sim,s_true=0.01,AuxARG,0.01171,0.00836,0.01506,logLR=24.66
+Fig4c_clues2_sim,s_true=0.01,SINGER_clean,0.00859,0.00589,0.01128,logLR=18.56
+Fig4c_clues2_sim,s_true=0.01,Threads_POLEGON,0.01082,0.00716,0.01448,logLR=22.24
+Fig4c_clues2_sim,s_true=0.02,Oracle_true_tree,0.01445,0.01057,0.01834,logLR=33.77
+Fig4c_clues2_sim,s_true=0.02,AuxARG,0.00949,0.00637,0.01262,logLR=17.60
+Fig4c_clues2_sim,s_true=0.02,SINGER_clean,0.00630,0.00359,0.00900,logLR=9.16
+Fig4c_clues2_sim,s_true=0.02,Threads_POLEGON,0.01104,0.00734,0.01474,logLR=21.58
+Fig4d_clues2_LCT_GBR_eur_coal,rs4988235,AuxARG,0.01714,0.01231,0.02197,logLR=23.43;neg_log10_p=11.12
+Fig4d_clues2_LCT_GBR_eur_coal,rs4988235,SINGER_clean,0.02884,0.02200,0.03567,logLR=39.26;neg_log10_p=18.10
+Fig4d_clues2_LCT_GBR_eur_coal,rs4988235,Threads_POLEGON,0.00952,0.00542,0.01362,logLR=11.66;neg_log10_p=5.86
+Fig4d_clues2_neutral_25snp,snp_01_pos_1000573.0,AuxARG,-0.00109,,,logLR=0.2300
+Fig4d_clues2_neutral_25snp,snp_02_pos_1033939.0,AuxARG,-0.00134,,,logLR=0.3526
+Fig4d_clues2_neutral_25snp,snp_03_pos_1066671.0,AuxARG,-0.00105,,,logLR=0.1909
+Fig4d_clues2_neutral_25snp,snp_04_pos_1099564.0,AuxARG,0.00024,,,logLR=0.0063
+Fig4d_clues2_neutral_25snp,snp_05_pos_1140138.0,AuxARG,-0.00061,,,logLR=0.0667
+Fig4d_clues2_neutral_25snp,snp_06_pos_1172254.0,AuxARG,0.00013,,,logLR=0.0025
+Fig4d_clues2_neutral_25snp,snp_07_pos_1207337.0,AuxARG,0.00118,,,logLR=0.1677
+Fig4d_clues2_neutral_25snp,snp_08_pos_1278230.0,AuxARG,0.00000,,,logLR=0.0000
+Fig4d_clues2_neutral_25snp,snp_09_pos_1310384.0,AuxARG,0.00374,,,logLR=1.3964
+Fig4d_clues2_neutral_25snp,snp_10_pos_1347059.0,AuxARG,-0.00125,,,logLR=0.2146
+Fig4d_clues2_neutral_25snp,snp_11_pos_1381215.0,AuxARG,0.00732,,,logLR=7.1394
+Fig4d_clues2_neutral_25snp,snp_12_pos_1413369.0,AuxARG,0.00047,,,logLR=0.0267
+Fig4d_clues2_neutral_25snp,snp_13_pos_1447118.0,AuxARG,-0.00075,,,logLR=0.1041
+Fig4d_clues2_neutral_25snp,snp_14_pos_1479897.0,AuxARG,0.00179,,,logLR=0.6035
+Fig4d_clues2_neutral_25snp,snp_15_pos_1556901.0,AuxARG,0.00061,,,logLR=0.0683
+Fig4d_clues2_neutral_25snp,snp_16_pos_1608532.0,AuxARG,0.00079,,,logLR=0.0958
+Fig4d_clues2_neutral_25snp,snp_17_pos_1642011.0,AuxARG,-0.00226,,,logLR=0.5600
+Fig4d_clues2_neutral_25snp,snp_18_pos_1679809.0,AuxARG,-0.00177,,,logLR=0.0388
+Fig4d_clues2_neutral_25snp,snp_19_pos_1712671.0,AuxARG,0.00175,,,logLR=0.3467
+Fig4d_clues2_neutral_25snp,snp_20_pos_1747394.0,AuxARG,0.00126,,,logLR=0.0414
+Fig4d_clues2_neutral_25snp,snp_21_pos_1780886.0,AuxARG,0.00079,,,logLR=0.1199
+Fig4d_clues2_neutral_25snp,snp_22_pos_1817074.0,AuxARG,0.00227,,,logLR=0.8348
+Fig4d_clues2_neutral_25snp,snp_23_pos_1868791.0,AuxARG,0.00428,,,logLR=1.1774
+Fig4d_clues2_neutral_25snp,snp_24_pos_1923061.0,AuxARG,-0.00152,,,logLR=0.4228
+Fig4d_clues2_neutral_25snp,snp_25_pos_1955344.0,AuxARG,0.00078,,,logLR=0.1154
+Fig4d_clues2_neutral_25snp,snp_01_pos_1000573.0,Threads_POLEGON,-0.00071,,,logLR=0.1077
+Fig4d_clues2_neutral_25snp,snp_02_pos_1033939.0,Threads_POLEGON,0.00099,,,logLR=0.1833
+Fig4d_clues2_neutral_25snp,snp_03_pos_1066671.0,Threads_POLEGON,0.00033,,,logLR=0.0218
+Fig4d_clues2_neutral_25snp,snp_04_pos_1099564.0,Threads_POLEGON,0.00131,,,logLR=0.3213
+Fig4d_clues2_neutral_25snp,snp_05_pos_1140138.0,Threads_POLEGON,0.00132,,,logLR=0.3803
+Fig4d_clues2_neutral_25snp,snp_06_pos_1172254.0,Threads_POLEGON,-0.00043,,,logLR=0.0368
+Fig4d_clues2_neutral_25snp,snp_07_pos_1207337.0,Threads_POLEGON,0.00169,,,logLR=0.4745
+Fig4d_clues2_neutral_25snp,snp_08_pos_1278230.0,Threads_POLEGON,0.00097,,,logLR=0.1920
+Fig4d_clues2_neutral_25snp,snp_09_pos_1310384.0,Threads_POLEGON,-0.00010,,,logLR=0.0016
+Fig4d_clues2_neutral_25snp,snp_10_pos_1347059.0,Threads_POLEGON,0.00064,,,logLR=0.0791
+Fig4d_clues2_neutral_25snp,snp_11_pos_1381215.0,Threads_POLEGON,-0.00022,,,logLR=0.0100
+Fig4d_clues2_neutral_25snp,snp_12_pos_1413369.0,Threads_POLEGON,0.00132,,,logLR=0.2288
+Fig4d_clues2_neutral_25snp,snp_13_pos_1447118.0,Threads_POLEGON,-0.00033,,,logLR=0.0201
+Fig4d_clues2_neutral_25snp,snp_14_pos_1479897.0,Threads_POLEGON,0.00142,,,logLR=0.3991
+Fig4d_clues2_neutral_25snp,snp_15_pos_1556901.0,Threads_POLEGON,0.00033,,,logLR=0.0168
+Fig4d_clues2_neutral_25snp,snp_16_pos_1608532.0,Threads_POLEGON,0.00069,,,logLR=0.0883
+Fig4d_clues2_neutral_25snp,snp_17_pos_1642011.0,Threads_POLEGON,-0.00031,,,logLR=0.0158
+Fig4d_clues2_neutral_25snp,snp_18_pos_1679809.0,Threads_POLEGON,0.00122,,,logLR=0.2949
+Fig4d_clues2_neutral_25snp,snp_19_pos_1712671.0,Threads_POLEGON,0.00071,,,logLR=0.1092
+Fig4d_clues2_neutral_25snp,snp_20_pos_1747394.0,Threads_POLEGON,0.00050,,,logLR=0.0449
+Fig4d_clues2_neutral_25snp,snp_21_pos_1780886.0,Threads_POLEGON,-0.00036,,,logLR=0.0256
+Fig4d_clues2_neutral_25snp,snp_22_pos_1817074.0,Threads_POLEGON,-0.00019,,,logLR=0.0073
+Fig4d_clues2_neutral_25snp,snp_23_pos_1868791.0,Threads_POLEGON,0.00266,,,logLR=1.0165
+Fig4d_clues2_neutral_25snp,snp_24_pos_1923061.0,Threads_POLEGON,-0.00094,,,logLR=0.1776
+Fig4d_clues2_neutral_25snp,snp_25_pos_1955344.0,Threads_POLEGON,0.00095,,,logLR=0.1839

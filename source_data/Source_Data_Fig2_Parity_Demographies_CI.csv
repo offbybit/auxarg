@@ -1,0 +1,29 @@
+panel_regime,method,n_haplotypes,runtime_s,pearson_r_log10,spearman_rho_log10,rmse_log10,ci95_pct,notes
+Fig2a_parity_n40,full_fixed_vs_pbwt_fixed,40,,0.98003,,,,rel_diff=0.77%;sd_ratio=1.0069
+Fig2a_parity_n40,full_fixed_vs_pbwt_coalesced,40,,0.97601,,,,rel_diff=0.05%;sd_ratio=1.0101
+Fig2a_no_rescale,demo_const_n400_default_with_scaler,400,91.44,0.8908,0.8607,0.2584,88.40,bias=+0.0280;Rhat_med=1.255;ESS_med=11.4
+Fig2a_no_rescale,demo_const_n400_strict_no_rescale,400,73.87,0.8734,0.8540,0.3354,86.86,bias=+0.0083;Rhat_med=1.239;ESS_med=12.0
+Fig2a_no_rescale,demo_bottleneck_n400_default_with_scaler,400,65.38,0.8979,0.8930,0.3023,86.54,bias=+0.0570;Rhat_med=1.238;ESS_med=12.0
+Fig2a_no_rescale,demo_bottleneck_n400_strict_no_rescale,400,52.61,0.8643,0.8945,0.3753,83.20,bias=+0.0601;Rhat_med=1.163;ESS_med=15.9
+Fig2bc_demo_const,"AuxARG (4c, 3-seed mean+/-SD)",400,82.65+/-4.31,0.8902+/-0.0005,0.8605+/-0.0003,0.2590+/-0.0006,87.83+/-0.52,Rhat=1.237;ESS=12.1;80_draws
+Fig2bc_demo_const,"AuxARG (4c, long -n120 -thin80 -b20)",400,736.42,0.9153,0.8859,0.2303,93.03,Rhat=1.043;ESS=68.2;400_draws;5.55_ESS_per_min
+Fig2bc_demo_const,SINGER v0.1.9 clean (4c),400,780.64,0.8878,0.8512,0.2614,87.55,
+Fig2bc_demo_const,Relate + EstPopSize,400,198.7,0.8542,0.7950,0.3010,,
+Fig2bc_demo_const,Threads(--fit) + POLEGON(100),400,10.7,0.8456,0.7680,0.3161,37.09,
+Fig2bc_demo_const,tsinfer + tsdate,400,9.9,0.8294,0.7610,0.3358,,
+Fig2bc_demo_bottleneck,"AuxARG (4c, 3-seed mean+/-SD)",400,62.57+/-4.51,0.8967+/-0.0010,0.8906+/-0.0027,0.3040+/-0.0015,85.94+/-0.68,Rhat=1.224;ESS=12.6
+Fig2bc_demo_bottleneck,SINGER v0.1.9 clean (4c),400,379.07,0.9045,0.8947,0.2921,87.41,
+Fig2bc_demo_bottleneck,Relate + EstPopSize,400,132.8,0.8420,0.8182,0.3801,,
+Fig2bc_demo_bottleneck,Threads(--fit) + POLEGON(100),400,8.1,0.8533,0.8260,0.3624,37.88,
+Fig2bc_demo_bottleneck,tsinfer + tsdate,400,8.7,0.8440,0.8038,0.3778,,
+Fig2bc_demo_expgrowth,"AuxARG (4c, 3-seed mean+/-SD)",400,149.24+/-3.04,0.8425+/-0.0037,0.8370+/-0.0050,0.2646+/-0.0032,86.03+/-0.13,Rhat=1.331;ESS=9.7
+Fig2bc_demo_expgrowth,Relate + EstPopSize,400,324.7,0.8051,0.7632,0.3054,,
+Fig2bc_demo_expgrowth,Threads(--fit) + POLEGON(100),400,17.2,0.7562,0.7017,0.3256,30.85,
+Fig2bc_demo_expgrowth,tsinfer + tsdate,400,12.6,0.7698,0.7018,0.3192,,
+Fig2bcd_stdpopsim_ooa_mu235,"AuxARG (4c, -map, 3-seed mean+/-SD)",400,181.6+/-14.2,0.9256+/-0.0062,0.9066+/-0.0133,0.1817+/-0.0101,86.98+/-2.06,
+Fig2d_stdpopsim_seed2026,"AuxARG (4c, -map)",400,166.32,0.9323,0.9181,0.1735,89.21,KC_l0=470.23;KC_l1=2.65e6;RF=0.4559
+Fig2d_stdpopsim_seed2026,SINGER v0.1.9 clean (-recomb_map),400,953.60,0.9137,0.9041,0.1949,88.19,KC_l0=527.79;KC_l1=3.09e6;RF=0.4637
+Fig2d_stdpopsim_seed2026,"Threads(--fit,-map) + POLEGON(100)",400,9.32,0.8849,0.8653,0.2279,34.16,KC_l0=655.56;RF=0.4652
+Fig2d_stdpopsim_seed2026,tsinfer(RateMap) + tsdate,400,10.48,0.8704,0.8395,0.2425,,polytomies
+Fig2bc_bench_n2000,"AuxARG (4c, -n20 -thin40 --burnin5)",2000,215.6,0.8574,0.8167,0.2920,84.49,Rhat_med=1.376;ESS_med=9.0;rss=867.6MB
+Fig2bc_bench_n2000,Threads(--fit) + POLEGON(100),2000,33.3,0.8055,0.7150,0.3495,32.90,

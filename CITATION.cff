@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use AuxARG in academic work, please cite the software and accompanying manuscript."
+title: "AuxARG: Scalable Bayesian Ancestral Recombination Graph Inference via Bernoulli Auxiliary-Set Gibbs-MH and Event-Coalesced Forward Stepping"
+type: software
+version: "1.0.0"
+date-released: "2026-12-22"
+authors:
+  - family-names: "Liu"
+    given-names: "Jie"
+    orcid: "https://orcid.org/0009-0003-1386-8036"
+    email: "lingbulingtu@gmail.com"
+    affiliation: "Independent Researcher, Shanghai, China"
+repository-code: "https://github.com/offbybit/auxarg"
+doi: "10.5281/zenodo.PENDING"
+license: MIT
+keywords:
+  - ancestral recombination graph
+  - Bayesian MCMC
+  - PBWT
+  - coalescent
+  - tskit
+  - population genetics

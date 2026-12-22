@@ -1,0 +1,16 @@
+panel,configuration,n_haplotypes,chains,init_s,mcmc_s,total_s,peak_rss_mb,dim_init,dim_mcmc,speedup_vs_rust_base,speedup_vs_singer
+Fig1b_ablation_n400_1c,SINGER v0.1.9 clean (-O3 -march=native -flto),400,1,,,267.23,,,,,1.00
+Fig1b_ablation_n400_1c,1_rust_full_fixed_scalar,400,1,145.75,14.52,160.29,456.0,404.9,109.2,1.00,1.67
+Fig1b_ablation_n400_1c,2_rust_full_coalesced_scalar,400,1,44.27,4.55,48.84,184.2,433.6,100.2,3.28,5.47
+Fig1b_ablation_n400_1c,3_rust_pbwt_fixed_scalar,400,1,57.23,15.60,72.86,418.4,124.0,111.4,2.20,3.67
+Fig1b_ablation_n400_1c,4_rust_pbwt_coalesced_scalar,400,1,15.23,5.76,21.01,176.4,127.7,107.9,7.63,12.72
+Fig1b_ablation_n400_1c,5_rust_pbwt_coalesced_avx2,400,1,12.09,4.66,16.77,157.7,127.7,107.9,9.56,15.93
+Fig1c_scaling_1c,"SINGER v0.1.9 clean (1c, -n10 -thin10)",400,1,,,267.23,,,,,1.00
+Fig1c_scaling_1c,"SINGER v0.1.9 clean (1c, timed out >1650s)",1000,1,,,>1650,,,,,1.00
+Fig1c_scaling_1c,AuxARG scalar --no-simd (1c),400,1,15.23,5.76,21.01,176.4,127.7,107.9,7.63,12.72
+Fig1c_scaling_1c,AuxARG scalar --no-simd (1c),1000,1,,,60.57,,,,,>27.2
+Fig1c_scaling_1c,AuxARG AVX2 (1c),400,1,12.09,4.66,16.77,157.7,127.7,107.9,9.56,15.93
+Fig1c_scaling_1c,AuxARG AVX2 (1c),1000,1,,,52.45,,,,,>31.5
+Fig1c_scaling_4c,SINGER v0.1.9 clean (4c),400,4,,,780.64,,,,,1.00
+Fig1c_scaling_4c,"AuxARG (4c, 3-seed mean)",400,4,,,82.65,,,,,9.45
+Fig1c_scaling_4c,"AuxARG (4c, -n20 -thin40 --burnin5)",2000,4,,,215.6,867.6,151.3,107.1,,

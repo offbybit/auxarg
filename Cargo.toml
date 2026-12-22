@@ -1,0 +1,18 @@
+[package]
+name = "auxarg"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.86"
+authors = ["Jie Liu <lingbulingtu@gmail.com>"]
+description = "Zero-dependency pure-Rust Bayesian Ancestral Recombination Graph inference via Bernoulli Auxiliary-Set Gibbs-MH and Event-Coalesced Forward Stepping"
+license = "MIT"
+repository = "https://github.com/offbybit/auxarg"
+keywords = ["bioinformatics", "population-genetics", "arg", "mcmc", "tskit"]
+categories = ["science", "algorithms"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

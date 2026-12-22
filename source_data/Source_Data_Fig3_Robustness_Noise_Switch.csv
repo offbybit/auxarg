@@ -1,0 +1,20 @@
+panel,condition,method,runtime_s,primary_r,secondary_rho_or_within_r,rmse_log10,bias_log10,ci95_pct,notes
+Fig3a_hotspot_missing,flat_r_0pct_missing,AuxARG (4c),57.61,0.8872,0.8698,0.2671,+0.0363,84.87,
+Fig3a_hotspot_missing,map_0pct_missing,AuxARG (4c),71.35,0.8999,0.8858,0.2515,+0.0248,84.24,
+Fig3a_hotspot_missing,map_5pct_missing_asymmetric_prefix,AuxARG (4c),161.67,0.8783,0.8639,0.3147,-0.1505,60.03,28298/566000 masked
+Fig3a_hotspot_missing,map_5pct_missing_symmetric_fix,AuxARG (4c),80.2,0.8927,0.8796,0.2585,+0.0123,84.09,symmetric marginalization
+Fig3b_gt_err_mu129,clean,"AuxARG(4c,-map)",97.24,0.9151,0.9142,0.1953,+0.0293,86.99,
+Fig3b_gt_err_mu129,clean,"Threads(--fit,-map)+POLEGON(100)",4.49,0.8508,0.8355,0.2661,-0.0318,40.48,
+Fig3b_gt_err_mu129,gt_err_0.2pct,"AuxARG(4c,-map)",139.20,0.8797,0.8859,0.2303,-0.0332,76.00,
+Fig3b_gt_err_mu129,gt_err_0.2pct,"Threads(--fit,-map)+POLEGON(100)",9.01,0.7403,0.7435,0.3635,-0.1301,20.51,
+Fig3b_gt_err_mu129,gt_err_0.5pct,"AuxARG(4c,-map)",231.41,0.8392,0.8577,0.2761,-0.0903,65.58,
+Fig3b_gt_err_mu129,gt_err_0.5pct,"Threads(--fit,-map)+POLEGON(100)",12.66,0.6546,0.6671,0.4475,-0.2271,10.54,
+Fig3b_gt_err_mu235,gt_err_0.2pct_mu235,"AuxARG (4c, -map)",153.94,0.9008,0.8908,0.2122,-0.0729,66.15,mu=2.35e-8;6440_SNPs
+Fig3b_gt_err_mu235,gt_err_0.2pct_mu235,SINGER v0.1.9 clean (-recomb_map),698.65,0.8869,0.8735,0.2148,-0.0498,84.81,mu=2.35e-8;6440_SNPs
+Fig3b_gt_err_mu235,gt_err_0.2pct_mu235,Threads+POLEGON (--fit crashed),9.96,0.8524,0.8136,0.2504,+0.0808,26.11,mu=2.35e-8;6440_SNPs
+Fig3c_switch_err_diploid,clean_0sw,AuxARG (4c),,0.8971,0.9148,,,91.87,primary=dip4_r;secondary=within_r;hap_r=0.8952
+Fig3c_switch_err_diploid,clean_0sw,Threads+POLEGON,,0.8146,0.8823,,,37.72,primary=dip4_r;secondary=within_r
+Fig3c_switch_err_diploid,switch_1pct_629sw,AuxARG (4c),,0.8813,0.9023,,,86.55,primary=dip4_r;secondary=within_r;hap_r=0.4248
+Fig3c_switch_err_diploid,switch_1pct_629sw,Threads+POLEGON,,0.7935,0.8612,,,40.07,primary=dip4_r;secondary=within_r
+Fig3c_switch_err_diploid,switch_2pct_1383sw,AuxARG (4c),,0.8685,0.9000,,,85.60,primary=dip4_r;secondary=within_r;hap_r=0.3959
+Fig3c_switch_err_diploid,switch_2pct_1383sw,Threads+POLEGON,,0.7895,0.8420,,,37.05,primary=dip4_r;secondary=within_r
