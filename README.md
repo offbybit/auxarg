@@ -1,5 +1,7 @@
 # AuxARG
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25533134.svg)](https://doi.org/10.5281/zenodo.25533134)
+
 **AuxARG** is a zero-dependency, pure-Rust (`std` only, zero external crates, zero C/C++ FFI) Bayesian Ancestral Recombination Graph (ARG) inference engine designed for scalable full-topology posterior sampling (`n = 200` to `n = 2,000+` haplotypes on standard workstations).
 
 ## Key Algorithmic & Systems Features
@@ -112,7 +114,7 @@ docker run --rm auxarg:1.0.0 --help
 
 If you use AuxARG in academic work, please cite:
 
-- Liu, J. *Exact Bernoulli auxiliary-set MCMC enables scalable full-topology Bayesian ancestral recombination graph inference* (2026). Code: `https://github.com/offbybit/auxarg` (Zenodo DOI: `10.5281/zenodo.PENDING`).
+- Liu, J. *Exact Bernoulli auxiliary-set MCMC enables scalable full-topology Bayesian ancestral recombination graph inference* (2026). Code: `https://github.com/offbybit/auxarg` (Zenodo DOI: `10.5281/zenodo.25533134`).
 
 ## License
 
